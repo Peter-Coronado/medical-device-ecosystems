@@ -1,0 +1,8 @@
+item,value
+R_version,4.1.2
+platform,x86_64-w64-mingw32
+random_seed,12345
+kmeans_algorithm,Hartigan-Wong
+kmeans_nstart,25
+kmeans_iter_max,100
+scaling_method,standardization (scale function)

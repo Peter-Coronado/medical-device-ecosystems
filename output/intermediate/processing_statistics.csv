@@ -1,0 +1,5 @@
+doc_id,filename,text_length_raw,text_length_cleaned,processing_status
+GS027,GS027_Ludvigsen2023_cybersecurity.pdf,98144,89598,success
+GS162,GS162_Dai2024_manufacturer.pdf,20378,14647,success
+GS174,GS174_Banerjee2019_clinical.pdf,63557,25719,success
+GS200,GS200_Quigley2023_regulatory.pdf,16325,15209,success

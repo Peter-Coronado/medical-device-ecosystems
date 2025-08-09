@@ -1,0 +1,24 @@
+{
+  "study_info": {
+    "total_articles": [162],
+    "included_articles": [144],
+    "excluded_articles": [18],
+    "themes": ["regulatory", "clinical", "data_theme", "manufacturer"],
+    "optimal_k": [2]
+  },
+  "cluster_sizes": {
+    "1": [101],
+    "2": [43]
+  },
+  "validation_metrics": {
+    "average_silhouette": [0.354],
+    "calinski_harabasz": [63.031],
+    "total_wss": [396.154],
+    "between_ss": [175.846]
+  },
+  "pca_variance": {
+    "pc1_variance": [44.3],
+    "pc2_variance": [29.5],
+    "total_explained": [73.8]
+  }
+}

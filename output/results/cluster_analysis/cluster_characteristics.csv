@@ -1,0 +1,4 @@
+new_cluster,n,regulatory_mean,clinical_mean,data_theme_mean,manufacturer_mean,cluster_identity
+1,94,0.1,0.204,0.629,0.068,Data-Dominant
+2,35,0.403,0.348,0.203,0.046,Regulatory-Clinical
+3,15,0.115,0.184,0.275,0.426,Manufacturer-Oriented

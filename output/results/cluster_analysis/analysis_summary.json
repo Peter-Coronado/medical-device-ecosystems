@@ -1,0 +1,48 @@
+{
+  "study_info": {
+    "total_articles": [144],
+    "base_clusters": [2],
+    "optimal_clusters": [3],
+    "method_selected": ["Hierarchical"]
+  },
+  "cluster_evaluation": {
+    "elbow_optimal_k": [2],
+    "silhouette_optimal_k": [2],
+    "selected_k": [3],
+    "silhouette_score": [0.4112]
+  },
+  "cluster_distribution": {
+    "1": [94],
+    "2": [35],
+    "3": [15]
+  },
+  "cluster_characteristics": [
+    {
+      "new_cluster": 1,
+      "n": 94,
+      "regulatory_mean": 0.1,
+      "clinical_mean": 0.204,
+      "data_theme_mean": 0.629,
+      "manufacturer_mean": 0.068,
+      "cluster_identity": "Data-Dominant"
+    },
+    {
+      "new_cluster": 2,
+      "n": 35,
+      "regulatory_mean": 0.403,
+      "clinical_mean": 0.348,
+      "data_theme_mean": 0.203,
+      "manufacturer_mean": 0.046,
+      "cluster_identity": "Regulatory-Clinical"
+    },
+    {
+      "new_cluster": 3,
+      "n": 15,
+      "regulatory_mean": 0.115,
+      "clinical_mean": 0.184,
+      "data_theme_mean": 0.275,
+      "manufacturer_mean": 0.426,
+      "cluster_identity": "Manufacturer-Oriented"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+selected_method,selected_k,statistical_optimal_k,total_articles,silhouette_score_k3,silhouette_score_k2,silhouette_score_k4,min_cluster_size,max_cluster_size,within_ss,rationale
+Hierarchical,3,2,144,0.4111743493173643,0.41802412552701257,0.33434090942902234,15,94,NA,"k=3 selected based on elbow method, superior silhouette scores, clear visual separation, and domain interpretability"

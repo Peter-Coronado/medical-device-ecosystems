@@ -1,0 +1,3 @@
+cluster,n_articles,regulatory_mean,regulatory_sd,clinical_mean,clinical_sd,data_mean,data_sd,manufacturer_mean,manufacturer_sd
+1,101,0.092,0.093,0.195,0.114,0.606,0.16,0.108,0.146
+2,43,0.372,0.227,0.335,0.17,0.212,0.127,0.081,0.136
